@@ -1,4 +1,4 @@
-# Why CAPSTONE customer might want you to use a private repository rather than a public one?
+## Why CAPSTONE customer might want you to use a private repository rather than a public one?
 Private repositories allow the CAPSTONE customer to save the code without exposing it to the public. Programs that are now proprietary to the customer and that he does not wish to share, for example. It's essentially simply a remote repository where you may back up your confidential code.
 Public repositories are free of cost, anyone who has the github account can add the repositories as many as they want. The CAPSTONE customers who does not want to share their programs can make their source code private, this does take some money to be used by the developers. <br/>
 If the CAPSTONE customer want to add some visibility check, in other words, they want to share and develop their application within the range of people, they can definitely take benefits from this facility. 
